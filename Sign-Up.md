@@ -1,1 +1,1 @@
-**Sign up**
+**Sign Up**
