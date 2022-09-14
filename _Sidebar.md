@@ -1,5 +1,5 @@
 ### HOME
 
 ### GETTING STARTED
-* Sign up
-* Sign In
+* [Sign up](./signup)
+* [Sign In](./signin)
