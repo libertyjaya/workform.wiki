@@ -10,19 +10,19 @@
 * [Fill in and submit](./Fill-in-and-Submit)
 * [See the result](./See-the-result)
 
-## Enter to workform
+### Enter to workform
 * [Sign up](./Sign-Up)
 * [Got invited](./Got-Invited)
 * [Forgot password](./Forgot-Password)
 * [Sign in](./Sign-In)
 
-## Manage your account 
+### Manage your account 
 * [Account settings](./Account-Setting)
 * [Manage user](./Manage-User)
 * [Manage category](./Manage-Category)
 * [Change subscription](./Change-Subscription)
 
-## Form design 
+### Form design 
 * [Create a form](./Create-a-Form)
 * [Modify form](./Modify-Form)
 * [Form layouting](./Form-Layouting)
@@ -30,22 +30,22 @@
 * [Form as view](./Form-as-View)
 * [Form as PDF](./Form-as-PDF)
 
-## Form Layouting
+### Form Layouting
 * [Layout component](./Layout-Component)
 * [Controls](./Controls)
 
-## Form Settings
+### Form Settings
 * [Form status](./Form-Status)
 * [Validating status](./Validating-Status)
 * [Release status](./Release-Status)
 * [Process status](./Process-Status)
 
-## Formula
+### Formula
 * [Handling choices](./Handling-Choices)
 * [Handling formulas](./Handling-Formulas)
 * [Handling actions](./Handling-Actions)
 
-## Data Collecting 
+### Data Collecting 
 * [Share form](./Share-Form)
 * [Import data](./Import-Data)
 * [Export data](./Export-Data)
