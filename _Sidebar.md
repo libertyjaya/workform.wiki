@@ -30,24 +30,24 @@
 * [Form as View](./Form-as-View)
 * [Form as PDF](./Form-as-PDF)
 
-form layouting
-• layout component
-• controls
+## Form Layouting
+* [Layout Component](./Layout-Component)
+* [Controls](./Controls)
 
-form settings
-• form status
-• validating status
-• release status
-• process status
+## Form Settings
+* [Form Status](./Form-Status)
+* [Validating Status](./Validating-Status)
+* [Release Status](./Release-Status)
+* [Process Status](./Process-Status)
 
-formula
-• handling choices
-• handling formulas
-• handling actions
+## Formula
+* [Handling Choices](./Handling-Choices)
+* [Handling Formulas](./Handling-Formulas)
+* [Handling Actions](./Handling-Actions)
 
-data collecting (docs+video)
-• share form
-• import data
-• export data
-• filter data
+## Data Collecting 
+* [Share Form](./Share-Form)
+* [Import Data](./Import-Data)
+* [Export Data](./Export-Data)
+* [Filter Data](./Filter-Data)
 
