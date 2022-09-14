@@ -51,3 +51,16 @@
 * [Export Data](./Export-Data)
 * [Filter Data](./Filter-Data)
 
+# Learning
+* How to create your first form
+* How to create a simple validation
+* How to create a conditional validation
+* How to manage document autonumber
+* How to manage your stock
+* How to showing data from other form in choosebox or tokenbox
+
+
+# Blog 
+* Create your vacancy form in 5 minutes and publish it to your website
+* Create your salesforce monitoring form in 5 minutes
+
