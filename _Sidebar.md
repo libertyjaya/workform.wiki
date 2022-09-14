@@ -1,7 +1,7 @@
 # Home
 # Getting started
 
-## Quick start
+### Quick start
 * [Sign up](./Sign-Up)
 * [Sign in](./Sign-In)
 * [Create account](./Create-Account)
