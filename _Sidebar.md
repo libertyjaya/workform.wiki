@@ -15,3 +15,39 @@
 * [Got Invited](./Got-Invited)
 * [Forgot Password](./Forgot-Password)
 * [Sign In](./Sign-In)
+
+## Manage your account 
+* [Account Settings](./Account-Setting)
+* [Manage User](./Manage-User)
+* [Manage Category](./Manage-Category)
+* [Change Subscription](./Change-Subscription)
+
+## Form design 
+* [Create a Form](./Create-a-Form)
+* [Modify Form](./Modify-Form)
+* [Form Layouting](./Form-Layouting)
+* [Form Settings](./Form-Settings)
+* [Form as View](./Form-as-View)
+* [Form as PDF](./Form-as-PDF)
+
+form layouting
+• layout component
+• controls
+
+form settings
+• form status
+• validating status
+• release status
+• process status
+
+formula
+• handling choices
+• handling formulas
+• handling actions
+
+data collecting (docs+video)
+• share form
+• import data
+• export data
+• filter data
+
