@@ -15,4 +15,6 @@ On the Sign In has some options, including :
 ***
 ### Using Google
 1. Click **Google** button
-2. Choose your email account (email already registered on Workform)
+2. Enter your Google Account email and password. **(email already registered on Workform)**
+   * Choose your email account if your email already logged in on your PC.
+3. Click **Next**
