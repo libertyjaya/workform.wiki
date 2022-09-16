@@ -7,9 +7,6 @@ On the Sign Up has some options, including :
 
 ***
 
-
-
-
 ### Sign Up for Free
 * Enter a username on **Your Name** box.
 * Enter your current email address on **User Id** box.
