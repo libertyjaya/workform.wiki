@@ -1,5 +1,7 @@
 # Sign Up
 
+![Sign Up](https://user-images.githubusercontent.com/103107342/190941472-8bce940a-867c-4001-873f-3bf5b61c40c3.png)
+
 On the Sign Up has some options, including :
 * Sign Up for Free
 * Google
