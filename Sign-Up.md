@@ -8,7 +8,7 @@ On the Sign Up has some options, including :
 ***
 
 ### Sign Up for Free
-1. Enter a username on **Your Name** box.
+1. Enter your name on **Your Name** box.
 2. Enter your current email address on **User Id** box.
 3. Click **Sign Up For Free**
    * Note : Click **Clear** to reset the entered.
