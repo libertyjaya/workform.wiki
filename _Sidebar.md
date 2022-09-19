@@ -11,7 +11,6 @@
 * [See the result](./See-the-result)
 
 ### Enter to workform
-* [Sign up](./Sign-Up)
 * [Got invited](./Got-Invited)
 * [Forgot password](./Forgot-Password)
 * [Sign in](./Sign-In)
