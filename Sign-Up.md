@@ -1,15 +1,8 @@
 # Sign Up
 
-![Sign Up](https://user-images.githubusercontent.com/103107342/190941472-8bce940a-867c-4001-873f-3bf5b61c40c3.png)
+   ![Sign Up](https://user-images.githubusercontent.com/103107342/191890299-2148a59b-fb5e-45a5-a78d-9082dc7f6d6d.png)
 
-On the Sign Up has some options, including :
-* Sign Up for Free
-* Google
-* Meta
 
-***
-
-### Sign Up for Free
 1. Fill your name on **Your Name** box.
 2. Enter your current email address on **User Id** box.
 3. Click **Sign Up For Free**
