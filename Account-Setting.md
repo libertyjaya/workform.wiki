@@ -1,1 +1,1 @@
-**Accounting Setting**
+**Account Setting**
