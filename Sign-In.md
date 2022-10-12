@@ -22,5 +22,6 @@ On the Sign In has some options, including :
       - Click **Next**
     <img src="https://user-images.githubusercontent.com/103107342/195254097-93da822e-ef4a-439c-b7a8-07c418f73b54.png" width="830" height="430" />
 
+
    * If your email already logged in on your PC, **choose your email account**.
     <img src="https://user-images.githubusercontent.com/103107342/195249260-6f374e8a-da5d-4d23-a296-a330b119208c.png" width="409" height="460" />
