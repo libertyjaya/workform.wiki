@@ -18,7 +18,7 @@ On the Sign In has some options, including :
 ### Using Google
 1. Click **Google** button on Sign In Page.
    * If you haven't signed your Google account on your PC : 
-      - Enter your Google Account email and password. **(email already registered on Workform)**
+      - Enter your **Google Account Email** and **Password**. **(Email already registered on Workform)**
       - Click **Next**
     <img src="https://user-images.githubusercontent.com/103107342/195254097-93da822e-ef4a-439c-b7a8-07c418f73b54.png" width="830" height="430" />
 
