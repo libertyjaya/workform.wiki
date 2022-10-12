@@ -1,7 +1,6 @@
 # Sign Up
 
-<img src="https://user-images.githubusercontent.com/103107342/195289615-572b6d05-e62f-4e92-88b6-f59b931ba705.png" width="528" height="270" />
-
+<img src="https://user-images.githubusercontent.com/103107342/195293994-596c5287-ebeb-44c5-a7e9-f3254d410fc1.png" width="528" height="270" />
 
 
 1. Fill your name on **Your Name** box.
