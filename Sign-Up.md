@@ -1,6 +1,7 @@
 # Sign Up
 
-   ![Sign Up](https://user-images.githubusercontent.com/103107342/191890299-2148a59b-fb5e-45a5-a78d-9082dc7f6d6d.png)
+![Sign Up](https://user-images.githubusercontent.com/103107342/195289615-572b6d05-e62f-4e92-88b6-f59b931ba705.png)
+
 
 
 1. Fill your name on **Your Name** box.
