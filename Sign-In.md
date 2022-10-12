@@ -19,4 +19,6 @@ On the Sign In has some options, including :
 1. Click **Google** button
 2. Enter your Google Account email and password. **(email already registered on Workform)**
    * Choose your email account if your email already logged in on your PC.
+   <img src="https://user-images.githubusercontent.com/103107342/195249260-6f374e8a-da5d-4d23-a296-a330b119208c.png" width="439" height="490" />
+
 3. Click **Next**
