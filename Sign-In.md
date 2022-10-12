@@ -1,6 +1,6 @@
 # Sign In
 
-<img src="https://user-images.githubusercontent.com/103107342/191890882-a554953f-5df2-45e0-865e-5518f0b38fa3.png" width="400" height="200" />
+<img src="https://user-images.githubusercontent.com/103107342/195246256-76c721bf-5d66-475b-a87e-a0cd09667f8c.png" width="528" height="286" />
 
 
 On the Sign In has some options, including :
