@@ -1,6 +1,6 @@
 # Sign Up
 
-![Sign Up](https://user-images.githubusercontent.com/103107342/195289615-572b6d05-e62f-4e92-88b6-f59b931ba705.png)
+<img src="https://user-images.githubusercontent.com/103107342/195289615-572b6d05-e62f-4e92-88b6-f59b931ba705.png" width="528" height="270" />
 
 
 
