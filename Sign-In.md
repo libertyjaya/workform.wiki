@@ -1,6 +1,6 @@
 # Sign In
 
-![Sign In](https://user-images.githubusercontent.com/103107342/191890882-a554953f-5df2-45e0-865e-5518f0b38fa3.png)
+<img src="https://user-images.githubusercontent.com/103107342/191890882-a554953f-5df2-45e0-865e-5518f0b38fa3.png" width="400" height="200" />
 
 
 On the Sign In has some options, including :
