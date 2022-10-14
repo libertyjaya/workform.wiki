@@ -9,4 +9,4 @@
    * Note : Click **Clear** to reset the entered.
 4. Verify your email address with the code sent to your existing email. Then click **Next** and you enter the home page.
    * Note : Click the **Resend** button if you haven’t verification code email.
-   <img src="https://user-images.githubusercontent.com/103107342/195305816-3194cb6f-223e-4e79-9d3f-f068f1fb011c.png" width="800" height="160" />
+   <img src="https://user-images.githubusercontent.com/103107342/195305816-3194cb6f-223e-4e79-9d3f-f068f1fb011c.png" width="780" height="160" />
