@@ -11,3 +11,4 @@
    * **Import CSV Button**
      - Before uploading documents, make sure the excel document format is **.csv**.
      - Then click **Import CSV button** and choose excel file **.csv**.
+     - After that a dialog button appears, then you click the button and import file successfull.
