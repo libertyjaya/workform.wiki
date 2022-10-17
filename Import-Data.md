@@ -6,7 +6,7 @@
    * **Download CSV Format Button**
      - After clik Download CSV Format button, then it will look like the image below :
      - Input information according to the template that has been downloaded, then save.
-       * Note : Make sure when saving the document format remains **.csv**.
+       > Note : Make sure when saving the document format remains **.csv**.
 
    * **Import CSV Button**
      - Before uploading documents, make sure the excel document format is **.csv**.
